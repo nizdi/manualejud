@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manual EJUD - V2.47</title>
+<title>Manual EJUD - V2.50</title>
 <style>
 :root {
   --bg:#f5f7fb; --panel:#ffffff; --text:#1d2433; --muted:#64748b;
@@ -123,7 +123,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 <body>
 <header>
   <div class="toolbar">
-    <div class="brand">Manual EJUD · v2.47</div>
+    <div class="brand">Manual EJUD · v2.50</div>
     <input id="search" type="search" placeholder="Pesquisar no manual…">
     <button id="clearSearch">Limpar</button>
     <button id="theme">Tema</button>
@@ -135,7 +135,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
   <div class="disclaimer-modal">
     <h2 id="disclaimerTitle">Aviso importante</h2>
     <p>Este manual é independente e não possui vínculo ou filiação com o Tribunal de Justiça do Estado do Rio de Janeiro. O conteúdo é apenas informativo e não há responsabilidade por uso incorreto, interpretação equivocada ou consequências decorrentes de sua utilização.</p>
-    <div class="critical" style="margin:18px 0 0;font-size:1.05rem;line-height:1.5"><strong>AVISO — AFASTAMENTO DE 23 A 27/11/2026</strong><div style="margin-top:8px">O <strong>Dr. Marcelo Oliveira</strong> estará afastado nesse período. <strong>NÃO ENCAMINHAR PROCESSOS PARA REVISÃO A ELE</strong> entre os dias 23 e 27 de novembro.</div></div>
+    <div class="critical" style="margin:18px 0 0;font-size:1.05rem;line-height:1.5"><strong>AVISO — AFASTAMENTO DA JDS ÉRICA DE PAULA</strong><div style="margin-top:8px">A <strong>Dra. JDS Érica de Paula</strong> está afastada dos dia 30/11 ao dia 04/12. <strong>NÃO ENCAMINHAR PROCESSOS PARA REVISÃO A ELA</strong> durante o afastamento. <strong>Período não informado:</strong> confirmar o retorno antes de encaminhar novos processos.</div></div>
     <div class="disclaimer-modal-actions">
       <button id="closeDisclaimer" type="button">Entendi</button>
     </div>
@@ -150,7 +150,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 
   <main id="content">
     <h1 id="manual-pratico-de-utilizacao-do-ejud">Manual prático de utilização do eJUD</h1>
-<div class="version-tag" id="manual-version">Versão 2.47 · 25-11-26</div>
+<div class="version-tag" id="manual-version">Versão 2.50 · 30-11-26</div>
 <h2 id="rotinas-de-processamento-criminal-2o-grau">Rotinas de processamento criminal – 2º grau</h2>
 <div class="critical"><strong>ATENÇÃO — JANELA DE HORÁRIO PARA CONCLUSÃO:</strong> na <strong>9ª Câmara Criminal</strong> e no <strong>5º Grupo de Câmaras Criminais</strong>, a conclusão <strong>só pode ser aberta entre as 11h e as 17h</strong>. <strong>Não abra antes das 11h nem após as 17h.</strong></div>
 <blockquote>
@@ -1589,9 +1589,15 @@ At.te,</code></pre>
 <li>Em <strong>Complemento 1</strong>, informe <code>9999</code>.</li>
 <li>Se o recurso for <strong>tempestivo</strong>, escolha o carimbo correspondente: <strong>Embargos de Declaração → <code>7585</code> — “Certidão Embargos Tempestivos”</strong>; <strong>Agravo Interno → <code>608</code> — “Certidão de Agravo Interno Tempestivo”</strong>; <strong>Embargos Infringentes → <code>7691</code> — certidão de tempestividade dos Embargos Infringentes</strong>. Se for <strong>intempestivo</strong>, utilize uma certidão adequada, sem aplicar carimbo de tempestividade.</li>
 <li>Revise a certidão escolhida e <strong>assine com a canetinha</strong>.</li>
-<li>Depois da certidão, <strong>abra a conclusão</strong> seguindo o procedimento de conclusão já explicado neste manual. Para <strong>Embargos de Declaração</strong> ou <strong>Embargos Infringentes</strong>, observe obrigatoriamente a regra do <strong>redator do acórdão</strong> indicada abaixo.</li>
+<li>Depois da certidão, <strong>abra a conclusão</strong> seguindo o procedimento de conclusão já explicado neste manual. <strong>O destinatário muda conforme o recurso:</strong> Embargos de Declaração → redator do acórdão; Embargos Infringentes → relator original, mesmo que vencido. Confira o quadro abaixo.</li>
 </ol>
-<div class="critical"><strong>ATENÇÃO — CONCLUSÃO DOS EMBARGOS DE DECLARAÇÃO E EMBARGOS INFRINGENTES:</strong> a conclusão deve ser aberta para o <strong>DESEMBARGADOR OU JDS REDATOR DO ACÓRDÃO</strong>, ou seja, o magistrado responsável pela redação do acórdão, <strong>independentemente de ser ou não o relator original</strong>. Confira quem efetivamente redigiu o acórdão antes de selecionar o magistrado na conclusão. Se o relator original foi vencido, o <strong>Relator Designado</strong> (denominação utilizada no eJUD) é quem deve elaborar o acórdão; nesse caso, abra a conclusão para esse magistrado, <strong>e não para o relator vencido</strong>. O critério é sempre o <strong>REDATOR DO ACÓRDÃO</strong>.</div>
+<div class="icon-note"><strong>CONCLUSÃO DOS EMBARGOS — DESTINATÁRIOS DIFERENTES:</strong><p>Após a certificação, confira qual recurso foi interposto antes de selecionar o magistrado responsável pela conclusão.</p>
+<table><thead><tr><th>Recurso</th><th>Para quem abrir conclusão</th></tr></thead><tbody>
+<tr><td><strong>Embargos de Declaração</strong></td><td><strong>REDATOR DO ACÓRDÃO</strong> (Desembargador ou JDS). Se o relator original foi vencido e houve <strong>Relator Designado</strong> para redigir o acórdão, a conclusão vai ao <strong>redator/relator designado</strong>.</td></tr>
+<tr><td><strong>Embargos Infringentes</strong></td><td><strong>RELATOR ORIGINAL DO PROCESSO</strong>, <strong>mesmo que tenha sido vencido</strong>. <strong>Não encaminhar ao redator do acórdão nem ao Relator Designado</strong> apenas por terem elaborado o acórdão.</td></tr>
+</tbody></table>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:12px 0;font-weight:800"><span style="padding:10px 14px;border:1px solid var(--border);border-radius:8px">Embargos Infringentes</span><span style="font-size:1.5rem;color:var(--accent)">→</span><span style="padding:10px 14px;border:2px solid var(--accent);border-radius:8px">RELATOR ORIGINAL ✓<br><small>Mesmo se vencido</small></span><span style="color:var(--muted)">≠ Redator / Relator Designado</span></div>
+<strong>Regra de conferência:</strong> nos <strong>Embargos Infringentes</strong>, localize o relator original do feito; nos <strong>Embargos de Declaração</strong>, identifique quem efetivamente redigiu o acórdão.</div>
 <blockquote>
 <p><strong>Resumo:</strong> juntar o recurso → conferir o prazo aplicável (Embargos: CPP 48 horas; ECA/CPPM 5 dias) → MOVIMENTAR → <img class="ejud-icon" src="/manualejud/Imagens/inserir.png" alt="Ícone Inserir"> Nova fase/F5 → Certidão <code>50002</code> → Complemento 1 <code>9999</code> → certificar tempestividade (Embargos de Declaração <code>7585</code>, Agravo Interno <code>608</code> ou Embargos Infringentes <code>7691</code>) ou intempestividade → assinar → abrir conclusão.</p>
 </blockquote>
@@ -1736,7 +1742,7 @@ At.te,</code></pre>
 </ol>
 <div class="icon-note"><strong>Resumo:</strong> juntar petição como <strong>Recurso Ordinário</strong> → Remessa <code>123</code> → Destinatário <code>50666</code> → Motivo <strong>Autuar</strong> → confirmar <strong>Sim</strong> → Salvar → abrir movimento → Carimbo <code>7591</code>.</div>
 <h2 id="22-3-embargos-infringentes">22.3. Embargos Infringentes — remessa à 2ª Vice-Presidência</h2>
-<p>Após a interposição dos <strong>Embargos Infringentes</strong>, realize a certificação e abra conclusão ao <strong>redator do acórdão</strong>, conforme o <a href="#19-1-certidao-de-tempestividade"><strong>item 19.1</strong></a>. <strong>Quando retornar despacho recebendo os embargos</strong>, providencie a remessa à <strong>2ª Vice-Presidência</strong>.</p>
+<p>Após a interposição dos <strong>Embargos Infringentes</strong>, realize a certificação e abra conclusão ao <strong>RELATOR ORIGINAL do processo, ainda que tenha sido vencido</strong>, conforme o <a href="#19-1-certidao-de-tempestividade"><strong>item 19.1</strong></a>. <strong>Não encaminhe a conclusão ao redator do acórdão ou Relator Designado</strong> somente porque o relator original ficou vencido. <strong>Quando retornar despacho recebendo os embargos</strong>, providencie a remessa à <strong>2ª Vice-Presidência</strong>.</p>
 <ol>
 <li>Confira se há <strong>despacho determinando o prosseguimento dos Embargos Infringentes</strong>, frequentemente com a redação <em>“Dê-se prosseguimento na forma do Regimento Interno do Tribunal de Justiça.”</em> A remessa descrita aqui ocorre <strong>após esse despacho</strong>, não imediatamente após a interposição. Verifique o contexto do despacho antes de movimentar.</li>
 <li>Crie uma nova movimentação com <strong>Fase <code>123</code> — Remessa</strong>.</li>
@@ -1746,7 +1752,7 @@ At.te,</code></pre>
 <li><strong>Confirme que o campo Destino foi preenchido com <code>3205</code></strong> antes de salvar. Se aparecer outro código, não conclua a remessa sem conferir o destino correto.</li>
 <li>Conferidos os dados, <strong>salve a movimentação</strong>.</li>
 </ol>
-<div class="icon-note"><strong>Resumo:</strong> interposição dos Embargos Infringentes → certidão → conclusão ao redator do acórdão → <strong>despacho recebendo os embargos</strong> → Fase <code>123</code> → Destinatário <code>50663</code> → Complemento 2 <code>50080</code> → <strong>Motivo: Embargos Infringentes</strong> → <strong>confirmar Destino <code>3205</code></strong> → salvar.</div>
+<div class="icon-note"><strong>Resumo:</strong> interposição dos Embargos Infringentes → certidão → conclusão ao relator original (mesmo vencido) → <strong>despacho recebendo os embargos</strong> → Fase <code>123</code> → Destinatário <code>50663</code> → Complemento 2 <code>50080</code> → <strong>Motivo: Embargos Infringentes</strong> → <strong>confirmar Destino <code>3205</code></strong> → salvar.</div>
 <h2 id="22-4-recebimento-decisao-stj">22.4. Recebimento de decisão do STJ</h2>
 <p>Quando chegar uma <strong>decisão do Superior Tribunal de Justiça (STJ)</strong> relacionada a processo em tramitação na Câmara, a Secretaria e o gabinete devem verificar seu conteúdo e as possíveis providências necessárias.</p>
 <ol>
@@ -2115,7 +2121,7 @@ At.te,</code></pre>
 <hr />
 <h1 id="26-monitoracao-eletronica-botao-panico">26. Monitoração Eletrônica com Botão do Pânico</h1>
 <p>Quando a decisão determinar <strong>soltura com monitoração eletrônica</strong> e, se for o caso, <strong>botão do pânico à vítima</strong>, siga integralmente o fluxo normal do <a href="#24-alvara-de-soltura"><strong>24. Alvará de Soltura</strong></a>: conferir a <strong>Certidão / Nada Consta</strong>, expedir o Alvará no BNMP, cumprir as etapas de assinatura e encaminhamento de <strong>e-mail à SARQ</strong> e demais providências aplicáveis. <strong>Além disso</strong>, providencie os documentos e controles específicos abaixo.</p>
-<div class="critical"><strong>NÃO BASTA EXPEDIR O ALVARÁ:</strong> em caso de monitoração cautelar, confeccione também o <strong>MANDADO DE MONITORAMENTO ELETRÔNICO CAUTELAR</strong>. Confira todas as determinações da decisão, inclusive as referentes à vítima, e observe eventual ordem de cumprimento concomitante do mandado com a soltura.</div>
+<div class="critical"><strong>OBRIGATÓRIO — MONITORAMENTO + TERMO DE COMPROMISSO:</strong> todo <strong>MANDADO DE MONITORAMENTO ELETRÔNICO CAUTELAR</strong> deve ser acompanhado do respectivo <strong>TERMO DE COMPROMISSO</strong>. <strong>NÃO expedir um sem o outro.</strong> Para o termo, utilize <strong>Fase <code>60</code>, Complemento <code>528</code> e Carimbo <code>7710</code></strong>, preenchendo integralmente todos os campos indicados entre <code>[ ]</code>. Confira todas as determinações da decisão, inclusive as referentes à vítima, e observe eventual ordem de cumprimento concomitante do mandado com a soltura.</div>
 <h2 id="26-1-mandado-monitoramento">26.1. Mandado de Monitoramento Eletrônico Cautelar</h2>
 <p>Leia a decisão integralmente antes de preencher. Verifique quais cautelares foram efetivamente impostas: <strong>proibição de acesso a locais</strong>, <strong>proibição de contato</strong>, <strong>proibição de aproximação</strong>, <strong>comparecimento periódico em juízo</strong>, <strong>proibição de ausentar-se da comarca</strong>, <strong>monitoração eletrônica</strong> e outras medidas específicas. Não marque nem acrescente medida que não tenha sido determinada.</p>
 <h3 id="26-1-1-medidas-checkboxes">26.1.1. Medidas Cautelares Aplicadas</h3>
@@ -2135,8 +2141,22 @@ At.te,</code></pre>
 </tbody></table>
 <div class="icon-note"><strong>Referência espacial:</strong> se for necessário informar local protegido, registre <strong>somente um ponto de referência</strong> com o raio fixado na decisão (ex.: endereço da vítima, raio de 200 m), conforme a capacidade da tela. Confira a configuração efetiva com a unidade responsável e não substitua uma restrição judicial por um ponto vazio caso o sistema exija seu cadastramento geográfico.</div>
 <h2 id="26-2-termo-compromisso-monitoracao">26.2. Termo de Compromisso — Monitoração Eletrônica</h2>
-<p>Emita também o <strong>Termo de Compromisso</strong> para comparecimento à <strong>Divisão de Monitoramento Eletrônico no SIPEN</strong>, conforme a determinação. Utilize o <strong>Carimbo <code>10381</code> — “Termo Compromisso COM Monitoração Eletrônica”</strong>.</p>
-<div class="critical"><strong>REVISAR O MODELO:</strong> o Carimbo <code>10381</code> é atualmente um modelo da <strong>7ª Câmara</strong>. Antes de finalizar, adapte os dados da unidade, a identificação das partes e todas as cautelares efetivamente determinadas. Não mantenha referências incorretas à Câmara de origem do modelo.</div>
+<div class="critical"><strong>REGRA OBRIGATÓRIA:</strong> <strong>todo Mandado de Monitoramento Eletrônico exige Termo de Compromisso correspondente</strong>. Os dois documentos devem ser providenciados conjuntamente; <strong>não há hipótese de confeccionar o mandado sem o termo</strong> nesta rotina.</div>
+<p>Confeccione o <strong>Termo de Compromisso de Monitoração Eletrônica</strong>, observando o comparecimento à <strong>Divisão de Monitoramento Eletrônico no SIPEN</strong> e as condições da decisão.</p>
+<table><thead><tr><th>Campo</th><th>Preenchimento</th></tr></thead><tbody>
+<tr><td>Fase</td><td><strong><code>60</code></strong></td></tr>
+<tr><td>Complemento</td><td><strong><code>528</code></strong></td></tr>
+<tr><td>Carimbo</td><td><strong><code>7710</code></strong></td></tr>
+</tbody></table>
+<ol>
+<li>Em <strong>MOVIMENTAR</strong>, crie o expediente com <strong>Fase <code>60</code></strong> e <strong>Complemento <code>528</code></strong>.</li>
+<li>Salve e abra a movimentação para aplicar o <strong>Carimbo <code>7710</code></strong>.</li>
+<li><strong>Preencha TODOS os campos identificados por colchetes <code>[ ]</code></strong> no modelo, substituindo-os pelas informações corretas do processo, da pessoa monitorada e das cautelares estabelecidas na decisão.</li>
+<li>Revise integralmente o documento, confira se <strong>não ficou nenhum campo <code>[ ]</code> sem preenchimento</strong> e finalize/assine conforme a rotina.</li>
+<li>Confirme que <strong>tanto o mandado quanto o termo de compromisso</strong> foram efetivamente confeccionados antes de considerar a etapa concluída.</li>
+</ol>
+<div class="icon-note"><strong>ATUALIZAÇÃO DE MODELO:</strong> nesta rotina, o <strong>Carimbo <code>7710</code></strong> substitui a orientação anterior de utilizar o <code>10381</code> (modelo da 7ª Câmara).</div>
+<div class="icon-note"><strong>Resumo:</strong> Mandado de Monitoramento Eletrônico <strong>+ Termo de Compromisso obrigatório</strong> → Fase <code>60</code> → Complemento <code>528</code> → Carimbo <code>7710</code> → preencher <strong>todos</strong> os campos <code>[ ]</code> → revisar → finalizar.</div>
 <h2 id="26-3-botao-panico-vitima">26.3. Botão do Pânico — intimação da vítima</h2>
 <p><strong>Somente se a decisão determinar a entrega do botão do pânico à vítima</strong>, expeça <strong>Mandado de Intimação</strong> específico, utilizando o <strong>Carimbo <code>7674</code> — “MANDADO DE INTIMAÇÃO - VÍTIMA - BOTÃO DO PÂNICO - NOVO”</strong>.</p>
 <div class="critical"><strong>UTILIZAR O CARIMBO ESPECÍFICO <code>7674</code>:</strong> ele já contém o texto padrão pertinente e a <strong>indicação de urgência</strong>. Confira os dados da vítima, a determinação judicial, o destino de cumprimento e a Central de Mandados competente, conforme <a href="#7-intimacoes-pessoais"><strong>tópico 7</strong></a>.</div>
@@ -2147,7 +2167,7 @@ At.te,</code></pre>
 <li><strong>Conferir o cumprimento do Mandado de Monitoramento Eletrônico Cautelar e do Alvará de Soltura no BNMP</strong>, registrando a certidão de cumprimento correspondente.</li>
 <li><strong>Certificar o cumprimento no processo eJUD</strong> e conferir a presença dos documentos/comprovantes pertinentes. Não considerar o fluxo concluído enquanto houver cumprimento ou documentação pendente.</li>
 </ol>
-<div class="icon-note"><strong>Resumo:</strong> Alvará normal (Nada Consta + BNMP + SARQ) → Mandado de Monitoramento Eletrônico Cautelar com todas as cautelares → Termo de Compromisso (<code>10381</code>, revisar modelo da 7ª Câmara) → se determinado, Mandado da vítima para Botão do Pânico (<code>7674</code>) → ofícios determinados → comprovantes e certidões de cumprimento no BNMP e no processo.</div>
+<div class="icon-note"><strong>Resumo:</strong> Alvará normal (Nada Consta + BNMP + SARQ) → <strong>Mandado de Monitoramento Eletrônico Cautelar + Termo de Compromisso (obrigatoriamente juntos)</strong> → termo pela <strong>Fase <code>60</code> / Complemento <code>528</code> / Carimbo <code>7710</code></strong>, com <strong>todos os campos <code>[ ]</code> preenchidos</strong> → se determinado, Mandado da vítima para Botão do Pânico (<code>7674</code>) → ofícios determinados → comprovantes e certidões de cumprimento no BNMP e no processo.</div>
 <h2 id="26-5-certidao-cumprimento-monitoramento">26.5. Certidão de Cumprimento de Monitoramento Eletrônico</h2>
 <p><strong>Após o efetivo cumprimento do Mandado de Monitoramento Eletrônico Cautelar</strong>, registre a certidão correspondente no <strong>BNMP</strong>:</p>
 <ol>
@@ -2705,7 +2725,10 @@ Complemento 1: 9999
 <details class="collapse-block" id="historico-versoes">
 <summary>Histórico de versões</summary>
 <div class="collapse-content">
-<p>Versão consolidada: <strong>2.47 — 25-11-26</strong>.</p>
+<p>Versão consolidada: <strong>2.50 — 30-11-26</strong>.</p>
+<p><strong>Alteração da versão 2.50:</strong> na janela inicial do manual, substituído o aviso já vencido de afastamento do Dr. Marcelo Oliveira pelo aviso de afastamento da Dra. JDS Érica de Paula, com orientação de não encaminhar processos para revisão durante o afastamento. Como não foi informado novo intervalo de datas, o aviso indica a necessidade de confirmar o retorno, sem atribuir datas não verificadas.</p>
+<p><strong>Alteração da versão 2.49:</strong> reforçada no item <strong>26</strong> a obrigatoriedade de expedir o <strong>Termo de Compromisso sempre que houver Mandado de Monitoramento Eletrônico</strong>. No item <strong>26.2</strong>, atualizado o procedimento para <strong>Fase <code>60</code>, Complemento <code>528</code> e Carimbo <code>7710</code></strong>, com preenchimento de todos os campos <code>[ ]</code>; substituída a antiga recomendação do Carimbo <code>10381</code>. Resumo e consulta rápida de códigos atualizados.</p>
+<p><strong>Correção da versão 2.48:</strong> nos itens <strong>19.1</strong> e <strong>22.3</strong>, diferenciados os destinatários das conclusões: <strong>Embargos de Declaração</strong> seguem ao <strong>redator do acórdão</strong>, enquanto <strong>Embargos Infringentes</strong> seguem ao <strong>relator original</strong>, mesmo vencido. Substituído o alerta anterior por quadro comparativo com fluxo visual. Esta correção prevalece sobre a orientação da versão 2.34 quanto aos Embargos Infringentes.</p>
 <p><strong>Alteração da versão 2.47:</strong> nos itens <strong>13.1 e 13.3</strong>, incluído o <strong>Carimbo <code>7702</code> — [VEP - AG. EXEC./AP. PROVIDA RÉU PRESO] ENC. ACÓRDÃO</strong> para encaminhamento de acórdão à VEP em Agravo em Execução Penal e em Apelação com réu preso e sentença modificada, esclarecendo que o modelo já é timbrado para a VEP; ressalvada a determinação expressa de oficiar a Vara de origem, hipótese em que se utiliza o carimbo padrão <code>7662</code>.</p>
 <p><strong>Correção da versão 2.46:</strong> seção <strong>25</strong> e itens <strong>25.1, 25.2 e 25.3</strong>: <strong>Agravo de Instrumento (final 0000) deve ser arquivado na Secretaria</strong>, conforme o item 25.2, e <strong>não baixado ao juízo de origem</strong>. A baixa do item 25.3 aplica-se a Apelação e RESE. Esta correção prevalece sobre orientações conflitantes de versões anteriores.</p>
 <p><strong>Alteração da versão 2.45:</strong> criado o item <strong>11.1 — Sorteio de revisor quando o relator estiver afastado</strong>, com vídeo, imagens <code>sorteiorevisor1.png</code> a <code>sorteiorevisor5.png</code> em tamanho médio, conferência da atribuição informatizada, atribuição ao revisor (Fase <code>50009</code>, Complemento 1 <code>59998</code>) e conclusão (Fase <code>51</code>, Magistrado <code>50010</code>, Motivo <code>50126</code>).</p>
@@ -2891,7 +2914,7 @@ const codeData = [
 ["50040","Recurso Ordinário"],["50042","Despacho/Decisão"],["50055","Contrarrazões"],
 ["50056","Ciência"],["50083","Parecer"],["50126","Para apreciação"],["50127","Razões"],
 ["50666","Destinatário ligado à 2ª Vice-Presidência — confirmar"],["50671","Defensoria Pública"],
-["50675","Ministério Público"],["59998","Cumprimento em certidões"],["66235","Mandado de Intimação — Tipo (Fase 60)"],["7582","Carimbo Solicita informações - Indeferimento Liminar"],["7623","Carimbo SOLICITA INFORMAÇÕES - SIMPLES"],["7626","Carimbo Comunica decisão"],["7632","Carimbo Mandado de Intimação"],["608","Carimbo Certidão de Agravo Interno Tempestivo"],["7635","Carimbo CERTIDÃO - DECURSO DE PRAZO"],["7683","Carimbo CERTIDÃO - NÃO APRESENTAÇÃO RAZÕES - ART. 600"],["7647","Carimbo Termo de Compromisso"],["7652","Carimbo MANDADO DE INTIMAÇÃO - PESSOAL - RAZÕES RECURSAIS"],["10401","Carimbo BNMP 3.0 Decisão c/ cautelares"],["66721","Comprovante de Malote"],
+["50675","Ministério Público"],["528","Complemento — Termo de Compromisso de Monitoração Eletrônica (Fase 60)"],["59998","Cumprimento em certidões"],["66235","Mandado de Intimação — Tipo (Fase 60)"],["7582","Carimbo Solicita informações - Indeferimento Liminar"],["7623","Carimbo SOLICITA INFORMAÇÕES - SIMPLES"],["7626","Carimbo Comunica decisão"],["7632","Carimbo Mandado de Intimação"],["608","Carimbo Certidão de Agravo Interno Tempestivo"],["7635","Carimbo CERTIDÃO - DECURSO DE PRAZO"],["7683","Carimbo CERTIDÃO - NÃO APRESENTAÇÃO RAZÕES - ART. 600"],["7710","Carimbo Termo de Compromisso de Monitoração Eletrônica — preencher todos os campos [ ]"],["7647","Carimbo Termo de Compromisso"],["7652","Carimbo MANDADO DE INTIMAÇÃO - PESSOAL - RAZÕES RECURSAIS"],["10401","Carimbo BNMP 3.0 Decisão c/ cautelares"],["66721","Comprovante de Malote"],
 ["70230","Comprovante de e-mail"],["17902","9ª Câmara Criminal — Consulta > Composição"],["23429","5º Grupo de Câmaras Criminais — Consulta > Composição"]
 ];
 
