@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manual EJUD - V2.50</title>
+<title>Manual EJUD - V2.51</title>
 <style>
 :root {
   --bg:#f5f7fb; --panel:#ffffff; --text:#1d2433; --muted:#64748b;
@@ -123,7 +123,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 <body>
 <header>
   <div class="toolbar">
-    <div class="brand">Manual EJUD · v2.50</div>
+    <div class="brand">Manual EJUD · v2.51</div>
     <input id="search" type="search" placeholder="Pesquisar no manual…">
     <button id="clearSearch">Limpar</button>
     <button id="theme">Tema</button>
@@ -135,7 +135,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
   <div class="disclaimer-modal">
     <h2 id="disclaimerTitle">Aviso importante</h2>
     <p>Este manual é independente e não possui vínculo ou filiação com o Tribunal de Justiça do Estado do Rio de Janeiro. O conteúdo é apenas informativo e não há responsabilidade por uso incorreto, interpretação equivocada ou consequências decorrentes de sua utilização.</p>
-    <div class="critical" style="margin:18px 0 0;font-size:1.05rem;line-height:1.5"><strong>AVISO — AFASTAMENTO DA JDS ÉRICA DE PAULA</strong><div style="margin-top:8px">A <strong>Dra. JDS Érica de Paula</strong> está afastada dos dia 30/11 ao dia 04/12. <strong>NÃO ENCAMINHAR PROCESSOS PARA REVISÃO A ELA</strong> durante o afastamento. <strong>Período não informado:</strong> confirmar o retorno antes de encaminhar novos processos.</div></div>
+    <div class="critical" style="margin:18px 0 0;font-size:1.05rem;line-height:1.5"><strong>AVISO — AFASTAMENTO DA JDS ÉRICA DE PAULA</strong><div style="margin-top:8px">A <strong>Dra. JDS Érica de Paula</strong> está afastada dos dia 30/11 ao dia 04/12. <strong>NÃO ENCAMINHAR PROCESSOS PARA REVISÃO A ELA NEM ABRIR CONCLUSÃO</strong> durante o afastamento. <strong></div></div>
     <div class="disclaimer-modal-actions">
       <button id="closeDisclaimer" type="button">Entendi</button>
     </div>
@@ -150,7 +150,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 
   <main id="content">
     <h1 id="manual-pratico-de-utilizacao-do-ejud">Manual prático de utilização do eJUD</h1>
-<div class="version-tag" id="manual-version">Versão 2.50 · 30-11-26</div>
+<div class="version-tag" id="manual-version">Versão 2.51 · 30-11-26</div>
 <h2 id="rotinas-de-processamento-criminal-2o-grau">Rotinas de processamento criminal – 2º grau</h2>
 <div class="critical"><strong>ATENÇÃO — JANELA DE HORÁRIO PARA CONCLUSÃO:</strong> na <strong>9ª Câmara Criminal</strong> e no <strong>5º Grupo de Câmaras Criminais</strong>, a conclusão <strong>só pode ser aberta entre as 11h e as 17h</strong>. <strong>Não abra antes das 11h nem após as 17h.</strong></div>
 <blockquote>
@@ -364,10 +364,20 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 <li>Pressione <strong>Enter</strong>. Se os dados estiverem corretos, o eJUD carregará automaticamente o <strong>nome</strong> e o <strong>CPF</strong> vinculados à OAB.</li>
 <li>Confira os dados e clique em <img class="ejud-icon" src="/manualejud/Imagens/salvar.png" alt="Ícone Salvar"> <strong>Salvar</strong>.</li>
 </ol>
-<div class="critical"><strong>ETAPA FINAL — GERAR TERMO DE RETIFICAÇÃO:</strong> depois de salvar qualquer alteração feita em <strong>Ajuste de Dados Básicos</strong>, clique no botão <strong>“Gerar Termo de Retificação”</strong>, localizado na parte superior da tela. Esse comando cria no processo um <strong>novo Termo de Retificação</strong>, registrando formalmente as alterações realizadas — como correção de nomes, inclusão de advogados e demais ajustes da autuação.</div>
-<div class="icon-note"><strong>Resumo:</strong> Movimentação → Ajuste de Dados Básicos → fazer a correção/inclusão necessária → Salvar → <strong>Gerar Termo de Retificação</strong>.</div>
+<div class="critical"><strong>ETAPA FINAL — TERMO DE RETIFICAÇÃO (REGRA GERAL):</strong> após salvar alterações como correção de nomes, inclusão de advogados e outros dados da autuação em <strong>Ajuste de Dados Básicos</strong>, clique em <strong>“Gerar Termo de Retificação”</strong>, na parte superior da tela. <strong>EXCEÇÃO — anotação de Justiça Gratuita por determinação judicial:</strong> conforme entendimento da Secretaria, <strong>não gerar novo termo</strong>; quando o eJUD perguntar, escolha <strong>“Não”</strong>. Veja o item <a href="#3-8-3-justica-gratuita"><strong>3.8.3</strong></a>.</div>
+<div class="icon-note"><strong>Resumo — regra geral:</strong> Movimentação → Ajuste de Dados Básicos → fazer a correção/inclusão necessária → Salvar → <strong>Gerar Termo de Retificação</strong>. <strong>Exceção:</strong> anotação de Justiça Gratuita determinada pelo juiz → <strong>não gerar termo</strong> (item 3.8.3).</div>
 <h3 id="3-8-2-adicionar-defensoria-publica">3.8.2. Adicionar Defensoria Pública ao processo</h3>
 <div class="video-note"><strong>🎥 VÍDEO — Inclusão da Defensoria Pública</strong><a class="video-link" href="https://tjrj-my.sharepoint.com/:v:/r/personal/gabriel_diniz_tjrj_jus_br/Documents/Inclus%C3%A3o%20da%20Defensoria.mp4?d=wd43222670c874e88a3d37671d437b639&amp;csf=1&amp;web=1&amp;e=eGgUdf&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank" rel="noopener noreferrer">Abrir vídeo</a></div>
+<h3 id="3-8-3-justica-gratuita">3.8.3. Anotação de Justiça Gratuita por determinação judicial</h3>
+<p>Quando o <strong>juiz determinar a anotação da Justiça Gratuita</strong> no processo, faça o registro diretamente nos dados básicos do eJUD.</p>
+<ol>
+<li>Acesse <strong>Movimentação → Ajustes de Dados Básicos</strong>.</li>
+<li>Marque a caixa <strong>“Justiça Gratuita”</strong>.</li>
+<li>Clique em <strong>Salvar</strong>.</li>
+<li>Quando o sistema perguntar se deseja <strong>gerar novo Termo de Retificação</strong>, selecione <strong>“Não”</strong>.</li>
+</ol>
+<div class="icon-note"><strong>ENTENDIMENTO DA SECRETARIA:</strong> para essa anotação específica, <strong>não é necessário gerar novo Termo de Retificação</strong>. Basta marcar a opção <strong>Justiça Gratuita</strong>, salvar e responder <strong>“Não”</strong> à pergunta do sistema.</div>
+<div class="icon-note"><strong>Resumo:</strong> determinação judicial → <strong>Movimentação → Ajustes de Dados Básicos</strong> → marcar <strong>Justiça Gratuita</strong> → <strong>Salvar</strong> → <strong>Não</strong> gerar novo termo.</div>
 <hr />
 <h1 id="4-conferencias-especificas-em-processos-criminais">4. Conferências específicas em processos criminais</h1>
 <h2 id="4-1-termo-de-recebimento">4.1. Termo de Recebimento</h2>
@@ -2725,7 +2735,8 @@ Complemento 1: 9999
 <details class="collapse-block" id="historico-versoes">
 <summary>Histórico de versões</summary>
 <div class="collapse-content">
-<p>Versão consolidada: <strong>2.50 — 30-11-26</strong>.</p>
+<p>Versão consolidada: <strong>2.51 — 30-11-26</strong>.</p>
+<p><strong>Alteração da versão 2.51:</strong> criado o item <strong>3.8.3 — Anotação de Justiça Gratuita por determinação judicial</strong>: em Movimentação → Ajustes de Dados Básicos, marcar Justiça Gratuita e salvar; conforme entendimento da Secretaria, responder <strong>“Não”</strong> à geração de novo Termo de Retificação. Incluída ressalva à regra geral do item 3.8.1.</p>
 <p><strong>Alteração da versão 2.50:</strong> na janela inicial do manual, substituído o aviso já vencido de afastamento do Dr. Marcelo Oliveira pelo aviso de afastamento da Dra. JDS Érica de Paula, com orientação de não encaminhar processos para revisão durante o afastamento. Como não foi informado novo intervalo de datas, o aviso indica a necessidade de confirmar o retorno, sem atribuir datas não verificadas.</p>
 <p><strong>Alteração da versão 2.49:</strong> reforçada no item <strong>26</strong> a obrigatoriedade de expedir o <strong>Termo de Compromisso sempre que houver Mandado de Monitoramento Eletrônico</strong>. No item <strong>26.2</strong>, atualizado o procedimento para <strong>Fase <code>60</code>, Complemento <code>528</code> e Carimbo <code>7710</code></strong>, com preenchimento de todos os campos <code>[ ]</code>; substituída a antiga recomendação do Carimbo <code>10381</code>. Resumo e consulta rápida de códigos atualizados.</p>
 <p><strong>Correção da versão 2.48:</strong> nos itens <strong>19.1</strong> e <strong>22.3</strong>, diferenciados os destinatários das conclusões: <strong>Embargos de Declaração</strong> seguem ao <strong>redator do acórdão</strong>, enquanto <strong>Embargos Infringentes</strong> seguem ao <strong>relator original</strong>, mesmo vencido. Substituído o alerta anterior por quadro comparativo com fluxo visual. Esta correção prevalece sobre a orientação da versão 2.34 quanto aos Embargos Infringentes.</p>
