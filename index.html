@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manual EJUD - V2.57</title>
+<title>Manual EJUD - V2.58</title>
 <style>
 :root {
   --bg:#f5f7fb; --panel:#ffffff; --text:#1d2433; --muted:#64748b;
@@ -123,7 +123,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 <body>
 <header>
   <div class="toolbar">
-    <div class="brand">Manual EJUD · v2.57</div>
+    <div class="brand">Manual EJUD · v2.58</div>
     <input id="search" type="search" placeholder="Pesquisar no manual…">
     <button id="clearSearch">Limpar</button>
     <button id="theme">Tema</button>
@@ -150,7 +150,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 
   <main id="content">
     <h1 id="manual-pratico-de-utilizacao-do-ejud">Manual prático de utilização do eJUD</h1>
-<div class="version-tag" id="manual-version">Versão 2.57 · 04-12-26</div>
+<div class="version-tag" id="manual-version">Versão 2.58 · 04-12-26</div>
 <h2 id="rotinas-de-processamento-criminal-2o-grau">Rotinas de processamento criminal – 2º grau</h2>
 <div class="critical"><strong>ATENÇÃO — JANELA DE HORÁRIO PARA CONCLUSÃO:</strong> na <strong>9ª Câmara Criminal</strong> e no <strong>5º Grupo de Câmaras Criminais</strong>, a conclusão <strong>só pode ser aberta entre as 11h e as 17h</strong>. <strong>Não abra antes das 11h nem após as 17h.</strong></div>
 <blockquote>
@@ -2195,7 +2195,56 @@ At.te,</code></pre>
 <div class="icon-note"><strong>Resultado no BNMP:</strong> após o registro da certidão, o Mandado de Monitoramento Eletrônico deixa de constar como <strong>pendente</strong> e passa a constar como <strong>cumprido</strong>. Confira a mudança de situação no sistema e o registro correspondente no processo.</div>
 <hr />
 <h1 id="27-sessao-de-julgamento">27. Sessão de Julgamento</h1>
-<div class="icon-note"><strong>SEÇÃO EM CONSTRUÇÃO:</strong> espaço reservado para reunir as rotinas de trabalho relacionadas à <strong>Sessão de Julgamento</strong>. Os procedimentos serão acrescentados progressivamente conforme as orientações da Secretaria. <strong>Não há passo a passo definido nesta seção por enquanto.</strong></div>
+<p>Esta seção reúne as rotinas de preparação e acompanhamento da sessão, com especial atenção ao <strong>registro dos votos</strong> e à <strong>correção do texto da Certidão de Julgamento</strong>.</p>
+<h2 id="27-1-acesso-gerenciador-sessao">27.1. Acesso ao Gerenciador de Sessão e à Pauta Interna</h2>
+<p>No eJUD, acesse <strong>Movimentação → Sessão de Julgamento</strong>.</p>
+<img class="manual-img media" src="/manualejud/Imagens/sessao1.png" alt="Menu Movimentação — Sessão de Julgamento no eJUD">
+<div class="critical"><strong>HORÁRIO DO GERENCIADOR DE SESSÃO:</strong> o <strong>Gerenciador de Sessão</strong> somente pode ser aberto a partir do <strong>horário de início da própria sessão</strong>. Exemplo: se a sessão começa às <strong>13h</strong>, o Gerenciador só fica disponível <strong>a partir das 13h</strong>.</div>
+<div class="icon-note"><strong>ANTES DO INÍCIO DA SESSÃO:</strong> para consultar votos, organizar a pauta ou preparar/corrigir Certidões de Julgamento, utilize <strong>Sessões → Pauta Interna</strong>, sem depender da abertura do Gerenciador.</div>
+<p>Ao abrir a tela, selecione o <strong>órgão julgador</strong> e a <strong>data exata da sessão</strong>. <strong>Confira cuidadosamente o dia informado</strong> para não trabalhar na pauta de outra sessão.</p>
+<h2 id="27-2-abas-pauta-sessao">27.2. Abas Pauta e Sessão</h2>
+<p>A tela apresenta duas abas:</p>
+<ol>
+<li><strong>Pauta:</strong> reúne os processos que <strong>ainda não tiveram o voto registrado ou a Certidão de Julgamento lançada</strong>.</li>
+<li><strong>Sessão:</strong> recebe os processos <strong>após o lançamento da votação/certidão</strong>.</li>
+</ol>
+<img class="manual-img media" src="/manualejud/Imagens/sessao2.png" alt="Abas Pauta e Sessão na tela de julgamento">
+<div class="icon-note"><strong>ACOMPANHAMENTO EM TEMPO REAL:</strong> durante a sessão, acompanhe a votação dos Desembargadores e <strong>ajuste o texto da Certidão de Julgamento conforme o resultado efetivamente proclamado</strong>. Não deixe o texto automático sem conferência.</div>
+<h2 id="27-3-votos-resultado-e-acordao">27.3. Conferência dos votos, resultado e responsável pelo acórdão</h2>
+<p>Ao abrir um processo, pela aba <strong>Pauta</strong> ou <strong>Sessão</strong>, confira os dados do julgamento:</p>
+<ul>
+<li><strong>Magistrados votantes</strong> e identificação do <strong>relator</strong>;</li>
+<li><strong>Votos:</strong> quem acompanhou o relator, quem divergiu e quem acompanhou a divergência;</li>
+<li><strong>Responsável pela lavratura do acórdão:</strong> em regra, o relator; <strong>se o relator ficar vencido, confira quem foi designado para redigir o acórdão</strong>;</li>
+<li><strong>Resultado e tipo de decisão:</strong> verifique se houve conhecimento e provimento, não conhecimento, prejudicialidade ou outro resultado compatível com o julgamento efetivo;</li>
+<li><strong>Coerência:</strong> os campos estruturados e o texto da <strong>Certidão de Julgamento</strong> devem refletir o mesmo resultado.</li>
+</ul>
+<img class="manual-img grande" src="/manualejud/Imagens/sessao3.png" alt="Tela de processo na sessão com magistrados, votos, resultado e decisão">
+<div class="critical"><strong>USAR F2:</strong> nos campos <strong>Resultado</strong>, <strong>Decisão 1</strong> e <strong>Voto 1</strong>, utilize <strong>F2</strong> para consultar as opções disponíveis antes de escolher o preenchimento. Não presuma a opção pelo nome ou por um julgamento anterior.</div>
+<h2 id="27-4-edicao-certidao-julgamento">27.4. Abrir, conferir e editar a Certidão de Julgamento</h2>
+<p><strong>Dê dois cliques no número do processo</strong> para abrir a <strong>Certidão de Julgamento</strong>. Confira e edite o conteúdo de acordo com os votos e o resultado efetivamente registrados na sessão.</p>
+<img class="manual-img grande" src="/manualejud/Imagens/sessao4.png" alt="Exemplo de Certidão de Julgamento aberta para conferência e edição">
+<div class="critical"><strong>PADRÃO OBRIGATÓRIO DA SECRETARIA — UM PARÁGRAFO POR LINHA:</strong> a certidão costuma ser gerada com o texto contínuo, sem separação. <strong>TODA CERTIDÃO, APÓS GERADA, DEVE SER ABERTA, CONFERIDA E EDITADA</strong>, separando os assuntos em linhas/parágrafos distintos.</div>
+<ol>
+<li><strong>Votos e resultado do julgamento</strong> em um parágrafo;</li>
+<li><strong>Quem lavrará o acórdão</strong> em outro;</li>
+<li><strong>Quem ficou vencido</strong>, quando houver, em outro;</li>
+<li><strong>Quem fará declaração de voto</strong>, quando houver, em outro;</li>
+<li><strong>Quem participou do julgamento</strong> em outro.</li>
+</ol>
+<div class="icon-note"><strong>CONFERÊNCIA FINAL:</strong> a redação da certidão precisa corresponder aos campos de <strong>Resultado, Decisão 1 e Voto 1</strong>, aos votos proferidos e à indicação correta de quem lavrará o acórdão. A divisão dos parágrafos é <strong>determinação da Secretaria</strong> para melhorar a leitura.</div>
+<h2 id="27-5-pauta-interna-cores-inclusao">27.5. Pauta Interna — cores, pendências e tipo de inclusão</h2>
+<p>A <strong>Pauta Interna</strong> permite consultar e organizar os processos da sessão, inclusive <strong>antes do horário de início</strong>. A pauta também é criada nessa tela.</p>
+<img class="manual-img grande" src="/manualejud/Imagens/sessao5.png" alt="Pauta Interna com identificação visual dos processos e tipos de inclusão">
+<table><thead><tr><th>Identificação</th><th>Significado</th></tr></thead><tbody>
+<tr><td><strong>Bordô</strong></td><td>Processos provenientes da <strong>pauta de julgamento publicada</strong>.</td></tr>
+<tr><td><strong>Azul</strong></td><td>Processos <strong>incluídos em mesa</strong>, sem publicação na pauta.</td></tr>
+<tr><td><strong>Amarelo</strong></td><td><strong>Retorno de vista</strong>.</td></tr>
+<tr><td><strong>Negrito</strong></td><td>Indica <strong>petição pendente de juntada</strong>; atenção à pendência antes de prosseguir.</td></tr>
+</tbody></table>
+<p>Na parte inferior da tela, confira o <strong>tipo de inclusão</strong> escolhido para cada processo, conforme o caso: <strong>Em Mesa</strong>, <strong>Retificado</strong>, <strong>Em Pauta Antiga</strong>, <strong>Pauta do Dia</strong> ou <strong>Retorno de Vistas</strong>.</p>
+<div class="icon-note"><strong>IMPORTANTE:</strong> use as cores, o negrito e o tipo de inclusão para identificar a situação dos processos e eventuais pendências. <strong>Confirme a data e o órgão julgador</strong> antes de modificar a pauta.</div>
+<div class="icon-note"><strong>SEÇÃO EM DESENVOLVIMENTO:</strong> estas são as orientações iniciais de Sessão de Julgamento. Novas etapas serão acrescentadas conforme forem documentadas.</div>
 <hr />
 <h1 id="a-camaras-e-grupos-anotados">A. Câmaras e grupos anotados</h1>
 <p>Dois números aparecem em mais de uma fonte:</p>
@@ -2738,7 +2787,8 @@ Complemento 1: 9999
 <details class="collapse-block" id="historico-versoes">
 <summary>Histórico de versões</summary>
 <div class="collapse-content">
-<p>Versão consolidada: <strong>2.57 — 04-12-26</strong>.</p>
+<p>Versão consolidada: <strong>2.58 — 04-12-26</strong>.</p>
+<p><strong>Alteração da versão 2.58:</strong> ampliada a seção <strong>27 — Sessão de Julgamento</strong> com acesso ao Gerenciador apenas após o horário inicial da sessão; uso antecipado de <strong>Sessões → Pauta Interna</strong>; seleção do órgão julgador/data; distinção entre abas Pauta e Sessão; conferência dos votos, resultado e redator do acórdão com pesquisa <strong>F2</strong> nos campos Resultado, Decisão 1 e Voto 1; edição obrigatória da Certidão de Julgamento com cada assunto em parágrafo separado; identificação das cores bordô, azul, amarelo e negrito, e dos tipos de inclusão na Pauta Interna. Incluídas as imagens <code>sessao1.png</code> a <code>sessao5.png</code>.</p>
 <p><strong>Alteração da versão 2.57:</strong> item <strong>22.1</strong>: adicionado o passo final de abrir o movimento de remessa de REsp/RE após salvar e aplicar o Carimbo <code>7591</code> — REMESSA NOVA. Item <strong>11.1</strong>: eliminada a atribuição duplicada, pois o sorteio informatizado já designa o revisor; após conferir o movimento, abrir diretamente a conclusão ao revisor sorteado. Item <strong>26.5</strong>: exigida comprovação da instalação efetiva da tornozeleira antes da certidão de cumprimento, com inclusão da imagem <code>monitoramenteoemail.png</code>. Criada a seção <strong>27 — Sessão de Julgamento</strong>, inicialmente reservada para conteúdo futuro.</p>
 <p><strong>Alteração da versão 2.56:</strong> acrescentado ao item <strong>24 — Alvará de Soltura</strong> o tópico <strong>24.0 — Certidão / Nada Consta</strong>, com vídeo de confecção, esclarecimento de que qualquer integrante da equipe pode preparar a certidão, mas <strong>somente a Secretária ou Subsecretária podem assinar com token</strong>, e indicação de texto detalhado pendente. Reforçada nos itens <strong>24.4 e 26 (26.1, 26.2 e 26.4)</strong> a <strong>proibição de enviar Mandado de Monitoramento Eletrônico sem o Termo de Compromisso obrigatório</strong>, mantendo Fase <code>60</code>, Complemento <code>528</code> e Carimbo <code>7710</code>.</p>
 <p><strong>Correção da versão 2.55:</strong> seção <strong>25</strong>, quadro <strong>“Destino conforme a classe e o final do processo”</strong>, e itens <strong>25.1 e 25.3</strong>: explicitado que <strong>Apelação e Embargos Infringentes vinculados à Apelação seguem para BAIXA ao juízo de origem, e NÃO para arquivamento na Secretaria</strong>. Os Embargos Infringentes descem com a Apelação após a conclusão da tramitação e dos prazos pertinentes; mantidas as regras de arquivamento de Agravo de Instrumento (final 0000) e Agravo em Execução Penal (final 0500).</p>
