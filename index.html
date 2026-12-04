@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manual EJUD - V2.56</title>
+<title>Manual EJUD - V2.57</title>
 <style>
 :root {
   --bg:#f5f7fb; --panel:#ffffff; --text:#1d2433; --muted:#64748b;
@@ -123,7 +123,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 <body>
 <header>
   <div class="toolbar">
-    <div class="brand">Manual EJUD · v2.56</div>
+    <div class="brand">Manual EJUD · v2.57</div>
     <input id="search" type="search" placeholder="Pesquisar no manual…">
     <button id="clearSearch">Limpar</button>
     <button id="theme">Tema</button>
@@ -150,7 +150,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 
   <main id="content">
     <h1 id="manual-pratico-de-utilizacao-do-ejud">Manual prático de utilização do eJUD</h1>
-<div class="version-tag" id="manual-version">Versão 2.56 · 03-12-26</div>
+<div class="version-tag" id="manual-version">Versão 2.57 · 04-12-26</div>
 <h2 id="rotinas-de-processamento-criminal-2o-grau">Rotinas de processamento criminal – 2º grau</h2>
 <div class="critical"><strong>ATENÇÃO — JANELA DE HORÁRIO PARA CONCLUSÃO:</strong> na <strong>9ª Câmara Criminal</strong> e no <strong>5º Grupo de Câmaras Criminais</strong>, a conclusão <strong>só pode ser aberta entre as 11h e as 17h</strong>. <strong>Não abra antes das 11h nem após as 17h.</strong></div>
 <blockquote>
@@ -981,20 +981,9 @@ Antes de fazer <strong>qualquer atribuição ao revisor</strong>, confirme obrig
 <ol start="8">
 <li><strong>Abra o movimento criado e confirme</strong> a designação do revisor.</li>
 </ol>
-<h3 id="11-1-2-atribuicao-revisor">11.1.2. Atribuição ao revisor sorteado</h3>
-<p>Depois de verificar e confirmar o sorteio, crie um <strong>novo movimento</strong> no processo:</p>
-<table>
-<thead><tr><th>Campo</th><th>Preenchimento</th></tr></thead>
-<tbody>
-<tr><td>Fase</td><td><code>50009</code></td></tr>
-<tr><td>Complemento 1</td><td><code>59998</code></td></tr>
-<tr><td>Revisor</td><td><strong>Selecione o magistrado designado pelo sorteio</strong></td></tr>
-<tr><td>Motivo</td><td><strong>Revisor</strong></td></tr>
-</tbody>
-</table>
-<p>Salve a movimentação, conferindo se a atribuição corresponde ao <strong>revisor efetivamente sorteado</strong>.</p>
-<h3 id="11-1-3-conclusao-revisor">11.1.3. Conclusão ao revisor</h3>
-<p>Após a atribuição, <strong>abra conclusão ao revisor</strong>:</p>
+<div class="critical"><strong>NÃO CRIAR NOVA ATRIBUIÇÃO AO REVISOR:</strong> o <strong>sorteio informatizado já designa automaticamente o revisor</strong>. Depois de abrir o movimento e confirmar a designação, <strong>NÃO repita a atribuição</strong> por Fase <code>50009</code> / Complemento <code>59998</code>. <strong>O próximo passo é diretamente a CONCLUSÃO AO REVISOR SORTEADO.</strong></div>
+<h3 id="11-1-2-conclusao-revisor">11.1.2. Conclusão ao revisor sorteado</h3>
+<p>Após confirmar a movimentação criada automaticamente pelo sorteio, <strong>abra conclusão diretamente ao revisor sorteado</strong>, sem realizar nova atribuição:</p>
 <table>
 <thead><tr><th>Campo</th><th>Código / preenchimento</th></tr></thead>
 <tbody>
@@ -1004,7 +993,7 @@ Antes de fazer <strong>qualquer atribuição ao revisor</strong>, confirme obrig
 </tbody>
 </table>
 <p><strong>Salve</strong> a conclusão, abra a movimentação e <strong>aplique o carimbo</strong>, conferindo o gabinete destinatário.</p>
-<div class="icon-note"><strong>Resumo:</strong> copiar número do processo → Movimentação / Designação / Designação de Revisor → Local Físico <code>17902</code> → colar processo → Salvar → Designar Revisores → Sim → <strong>conferir movimentação criada</strong> → abrir e confirmar → atribuição <code>50009</code> / Complemento 1 <code>59998</code> / Motivo <strong>Revisor</strong> → conclusão Fase <code>51</code> / Magistrado <code>50010</code> / Motivo <code>50126</code> → salvar e carimbar.</div>
+<div class="icon-note"><strong>Resumo:</strong> copiar número do processo → Movimentação / Designação / Designação de Revisor → Local Físico <code>17902</code> → colar processo → Salvar → Designar Revisores → Sim → <strong>conferir movimentação criada automaticamente</strong> → abrir e confirmar a designação → <strong>NÃO fazer nova atribuição</strong> → <strong>abrir diretamente conclusão ao revisor sorteado</strong> (Fase <code>51</code> / Magistrado <code>50010</code> / Motivo <code>50126</code>) → salvar e carimbar.</div>
 <hr />
 <h1 id="12-pauta-e-sessao-de-julgamento">12. Pauta</h1>
 <p>As anotações distinguem:</p>
@@ -1735,7 +1724,8 @@ At.te,</code></pre>
 <tr><td>Destino</td><td><code>10685</code></td><td>2VP — DEARE Serviço de Processamento</td></tr>
 </tbody></table>
 <div class="critical"><strong>ATENÇÃO — RECURSO JÁ AUTUADO:</strong> o eJUD preenche automaticamente o <strong>Destino <code>10684</code></strong>. <strong>Altere para <code>10685</code></strong> antes de salvar a remessa. Não encaminhe para nova autuação um recurso que já foi autuado.</div>
-<div class="icon-note"><strong>Resumo:</strong> primeira remessa (não autuado) → Destino <code>10684</code> · retorno à 2ª Vice após autuação → Destino <code>10685</code>. Em ambos: <strong>Fase <code>123</code></strong> e <strong>Destinatário <code>70296</code></strong>.</div>
+<div class="icon-note"><strong>ETAPA FINAL — CARIMBAR A REMESSA:</strong> em <strong>ambas as hipóteses (REsp ou RE)</strong>, após conferir os campos e <strong>salvar a movimentação</strong>, <strong>abra o movimento de remessa criado e aplique o Carimbo <code>7591</code> — REMESSA NOVA</strong>. Não encerre o procedimento apenas ao salvar.</div>
+<div class="icon-note"><strong>Resumo:</strong> primeira remessa (não autuado) → Destino <code>10684</code> · retorno à 2ª Vice após autuação → Destino <code>10685</code>. Em ambos: <strong>Fase <code>123</code></strong> e <strong>Destinatário <code>70296</code></strong> → <strong>Salvar → abrir o movimento → Carimbo <code>7591</code> — REMESSA NOVA</strong>.</div>
 <h2 id="22-2-recurso-ordinario">22.2. Recurso Ordinário — remessa para autuação</h2>
 <div class="critical"><strong>ATENÇÃO — NÃO ENVIAR O RECURSO ORDINÁRIO ANTES DA CIÊNCIA DO MINISTÉRIO PÚBLICO!</strong> Aguarde a <strong>ciência tácita (decurso do prazo)</strong> ou a <strong>petição de ciência do Ministério Público</strong> antes de realizar a remessa.</div>
 <p>Quando houver interposição de <strong>Recurso Ordinário</strong>, primeiro junte a petição de recurso e depois remeta o processo à <strong>2ª Vice-Presidência</strong> para autuação.</p>
@@ -2186,7 +2176,10 @@ At.te,</code></pre>
 </ol>
 <div class="icon-note"><strong>Resumo:</strong> Alvará normal (Nada Consta + BNMP + SARQ) → <strong>Mandado de Monitoramento Eletrônico Cautelar + Termo de Compromisso (obrigatoriamente juntos)</strong> → termo pela <strong>Fase <code>60</code> / Complemento <code>528</code> / Carimbo <code>7710</code></strong>, com <strong>todos os campos <code>[ ]</code> preenchidos</strong> → se determinado, Mandado da vítima para Botão do Pânico (<code>7674</code>) → ofícios determinados → comprovantes e certidões de cumprimento no BNMP e no processo.</div>
 <h2 id="26-5-certidao-cumprimento-monitoramento">26.5. Certidão de Cumprimento de Monitoramento Eletrônico</h2>
-<p><strong>Após o efetivo cumprimento do Mandado de Monitoramento Eletrônico Cautelar</strong>, registre a certidão correspondente no <strong>BNMP</strong>:</p>
+<div class="critical"><strong>ATENÇÃO — A TORNOZELEIRA DEVE ESTAR EFETIVAMENTE INSTALADA!</strong> A <strong>Certidão de Cumprimento de Monitoramento Eletrônico</strong> só pode ser juntada/registrada <strong>DEPOIS DA EFETIVA COLOCAÇÃO DA TORNOZELEIRA ELETRÔNICA</strong> na pessoa monitorada, com confirmação do cumprimento. <strong>Mandado expedido, encaminhado ou recebido não significa monitoração já cumprida.</strong> Sem confirmação da instalação, <strong>NÃO emita nem junte a certidão de cumprimento.</strong></div>
+<p><strong>Referência visual:</strong> confira o comunicado de cumprimento recebido, como no exemplo de e-mail abaixo, antes de certificar a instalação.</p>
+<img class="manual-img grande" src="/manualejud/Imagens/monitoramenteoemail.png" alt="Exemplo de e-mail de confirmação da efetiva instalação da tornozeleira eletrônica para conferência antes da certidão de cumprimento">
+<p><strong>Somente após confirmar a instalação da tornozeleira</strong>, registre a certidão correspondente no <strong>BNMP</strong>:</p>
 <ol>
 <li>Localize a pessoa pelo <strong>nome e CPF</strong> ou pelo <strong>nome e nome da mãe</strong>. Confira os dados para não selecionar pessoa homônima.</li>
 <li><strong>Abra o cadastro da pessoa</strong> e selecione <strong>Incluir nova peça</strong>.</li>
@@ -2198,8 +2191,11 @@ At.te,</code></pre>
 <tr><td><strong>Data do cumprimento</strong></td><td>Informe a <strong>data em que o mandado foi efetivamente cumprido</strong>.</td></tr>
 <tr><td><strong>Unidade Comunicante</strong></td><td>Selecione <strong>Coordenação de Monitoração Eletrônica (COOME)</strong> ou <strong>SSP</strong>, quando o cumprimento tiver sido realizado por oficial de justiça, conforme a informação recebida.</td></tr>
 </tbody></table>
-<div class="critical"><strong>CONFIRA O CUMPRIMENTO:</strong> emita a certidão somente após confirmar que o mandado foi cumprido e que os dados do responsável, data e unidade comunicante correspondem ao cumprimento efetivo.</div>
+<div class="critical"><strong>CONFIRA A INSTALAÇÃO ANTES DE CERTIFICAR:</strong> a certidão depende da <strong>comprovação da efetiva colocação da tornozeleira eletrônica</strong>, como no comunicado de cumprimento ilustrado acima. Confira ainda se os dados do responsável, a data e a unidade comunicante correspondem ao cumprimento efetivo. <strong>Não certifique apenas com base na expedição do mandado.</strong></div>
 <div class="icon-note"><strong>Resultado no BNMP:</strong> após o registro da certidão, o Mandado de Monitoramento Eletrônico deixa de constar como <strong>pendente</strong> e passa a constar como <strong>cumprido</strong>. Confira a mudança de situação no sistema e o registro correspondente no processo.</div>
+<hr />
+<h1 id="27-sessao-de-julgamento">27. Sessão de Julgamento</h1>
+<div class="icon-note"><strong>SEÇÃO EM CONSTRUÇÃO:</strong> espaço reservado para reunir as rotinas de trabalho relacionadas à <strong>Sessão de Julgamento</strong>. Os procedimentos serão acrescentados progressivamente conforme as orientações da Secretaria. <strong>Não há passo a passo definido nesta seção por enquanto.</strong></div>
 <hr />
 <h1 id="a-camaras-e-grupos-anotados">A. Câmaras e grupos anotados</h1>
 <p>Dois números aparecem em mais de uma fonte:</p>
@@ -2742,7 +2738,8 @@ Complemento 1: 9999
 <details class="collapse-block" id="historico-versoes">
 <summary>Histórico de versões</summary>
 <div class="collapse-content">
-<p>Versão consolidada: <strong>2.56 — 03-12-26</strong>.</p>
+<p>Versão consolidada: <strong>2.57 — 04-12-26</strong>.</p>
+<p><strong>Alteração da versão 2.57:</strong> item <strong>22.1</strong>: adicionado o passo final de abrir o movimento de remessa de REsp/RE após salvar e aplicar o Carimbo <code>7591</code> — REMESSA NOVA. Item <strong>11.1</strong>: eliminada a atribuição duplicada, pois o sorteio informatizado já designa o revisor; após conferir o movimento, abrir diretamente a conclusão ao revisor sorteado. Item <strong>26.5</strong>: exigida comprovação da instalação efetiva da tornozeleira antes da certidão de cumprimento, com inclusão da imagem <code>monitoramenteoemail.png</code>. Criada a seção <strong>27 — Sessão de Julgamento</strong>, inicialmente reservada para conteúdo futuro.</p>
 <p><strong>Alteração da versão 2.56:</strong> acrescentado ao item <strong>24 — Alvará de Soltura</strong> o tópico <strong>24.0 — Certidão / Nada Consta</strong>, com vídeo de confecção, esclarecimento de que qualquer integrante da equipe pode preparar a certidão, mas <strong>somente a Secretária ou Subsecretária podem assinar com token</strong>, e indicação de texto detalhado pendente. Reforçada nos itens <strong>24.4 e 26 (26.1, 26.2 e 26.4)</strong> a <strong>proibição de enviar Mandado de Monitoramento Eletrônico sem o Termo de Compromisso obrigatório</strong>, mantendo Fase <code>60</code>, Complemento <code>528</code> e Carimbo <code>7710</code>.</p>
 <p><strong>Correção da versão 2.55:</strong> seção <strong>25</strong>, quadro <strong>“Destino conforme a classe e o final do processo”</strong>, e itens <strong>25.1 e 25.3</strong>: explicitado que <strong>Apelação e Embargos Infringentes vinculados à Apelação seguem para BAIXA ao juízo de origem, e NÃO para arquivamento na Secretaria</strong>. Os Embargos Infringentes descem com a Apelação após a conclusão da tramitação e dos prazos pertinentes; mantidas as regras de arquivamento de Agravo de Instrumento (final 0000) e Agravo em Execução Penal (final 0500).</p>
 <p><strong>Alteração da versão 2.54:</strong> corrigidas e atualizadas, na janela inicial, as datas de afastamento: <strong>Dra. JDS Érica de Paula, de 30/11 a 07/12/2026</strong>, e <strong>Dr. Marcelo Oliveira, de 07 a 11/12/2026</strong>, com orientação de não encaminhar processos para revisão nem abrir conclusões durante os respectivos afastamentos.</p>
