@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manual EJUD - V2.58</title>
+<title>Manual EJUD - V2.60</title>
 <style>
 :root {
   --bg:#f5f7fb; --panel:#ffffff; --text:#1d2433; --muted:#64748b;
@@ -123,7 +123,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 <body>
 <header>
   <div class="toolbar">
-    <div class="brand">Manual EJUD · v2.58</div>
+    <div class="brand">Manual EJUD · v2.60</div>
     <input id="search" type="search" placeholder="Pesquisar no manual…">
     <button id="clearSearch">Limpar</button>
     <button id="theme">Tema</button>
@@ -150,7 +150,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 
   <main id="content">
     <h1 id="manual-pratico-de-utilizacao-do-ejud">Manual prático de utilização do eJUD</h1>
-<div class="version-tag" id="manual-version">Versão 2.58 · 04-12-26</div>
+<div class="version-tag" id="manual-version">Versão 2.60 · 07-12-26</div>
 <h2 id="rotinas-de-processamento-criminal-2o-grau">Rotinas de processamento criminal – 2º grau</h2>
 <div class="critical"><strong>ATENÇÃO — JANELA DE HORÁRIO PARA CONCLUSÃO:</strong> na <strong>9ª Câmara Criminal</strong> e no <strong>5º Grupo de Câmaras Criminais</strong>, a conclusão <strong>só pode ser aberta entre as 11h e as 17h</strong>. <strong>Não abra antes das 11h nem após as 17h.</strong></div>
 <blockquote>
@@ -1070,7 +1070,7 @@ Antes de fazer <strong>qualquer atribuição ao revisor</strong>, confirme obrig
 <h1 id="13-julgamento">13. Julgamento</h1>
 <h2 id="13-1-comunicar-decisao-juizo-origem">13.1. Comunicar decisão ao juízo de origem</h2>
 <p>Depois do julgamento ou de decisão que exija comunicação, verifique se é necessário <strong>oficiar o juízo de 1ª instância de origem</strong> para dar ciência e permitir o cumprimento do que foi decidido.</p>
-<div class="critical"><strong>QUANDO FAZER:</strong> se o <strong>Habeas Corpus for concedido</strong>, deve ser feita a comunicação ao juízo de origem. A comunicação também deve ser realizada sempre que a <strong>decisão determinar expressamente</strong> que o juízo de origem seja comunicado ou oficiado.</div>
+<div class="critical"><strong>QUANDO FAZER:</strong> se o <strong>Habeas Corpus for concedido</strong>, deve ser feita a comunicação ao juízo de origem. <strong>RECLAMAÇÃO CRIMINAL: SEMPRE OFICIAR A VARA DE ORIGEM</strong>, independentemente de determinação expressa no julgamento, conforme orientação da Secretaria. A comunicação também deve ser realizada sempre que a <strong>decisão determinar expressamente</strong> que o juízo de origem seja comunicado ou oficiado.</div>
 <div class="icon-note"><strong>Quando não é necessário:</strong> se o Habeas Corpus <strong>não for concedido</strong> e a decisão <strong>não determinar comunicação</strong> ao juízo de origem, não é necessário expedir ofício de comunicação.</div>
 <p><strong>Escolha o carimbo conforme o que será encaminhado:</strong></p>
 <ul>
@@ -1078,7 +1078,7 @@ Antes de fazer <strong>qualquer atribuição ao revisor</strong>, confirme obrig
 <li><strong>Comunicação decorrente de Acórdão:</strong> como modelo padrão, utilize o <strong>Carimbo <code>7662</code> — “ENCAMINHO ACÓRDÃO”</strong>, especialmente quando houver necessidade de cumprimento pelo juízo de origem. Confeccione o <strong>Ofício</strong> com <strong>Fase <code>60</code> → Tipo <code>50007</code> → Carimbo <code>7662</code></strong>. <strong>Exceção:</strong> para encaminhar acórdão à <strong>VEP</strong> em <strong>Agravo em Execução Penal</strong> ou <strong>Apelação com réu preso e sentença modificada</strong>, prefira o <strong>Carimbo <code>7702</code></strong>, conforme o item <a href="#13-3-pos-sessao-acordaos-publicados"><strong>13.3</strong></a>. Se houver <strong>determinação expressa de oficiar a Vara de origem</strong>, utilize o <strong>carimbo padrão <code>7662</code></strong>, não o <code>7702</code>.</li>
 </ul>
 <p>Depois de confeccionar e finalizar o ofício, encaminhe-o ao <strong>destinatário competente pelo Malote Digital</strong>, conforme a determinação do julgamento.</p>
-<div class="icon-note"><strong>Resumo:</strong> <strong>outra decisão</strong> (sem Acórdão) → Carimbo <code>7626</code> — Comunica decisão · <strong>Acórdão à Vara de origem</strong> → Ofício Fase <code>60</code> / Tipo <code>50007</code> / Carimbo <code>7662</code> · <strong>Acórdão à VEP em Agravo em Execução ou Apelação com réu preso e sentença modificada</strong> → Carimbo <code>7702</code>, ressalvada ordem expressa de oficiar a Vara de origem.</div>
+<div class="icon-note"><strong>Resumo:</strong> <strong>Reclamação Criminal → SEMPRE oficiar a Vara de origem</strong> · <strong>outra decisão</strong> (sem Acórdão) → Carimbo <code>7626</code> — Comunica decisão · <strong>Acórdão à Vara de origem</strong> → Ofício Fase <code>60</code> / Tipo <code>50007</code> / Carimbo <code>7662</code> · <strong>Acórdão à VEP em Agravo em Execução ou Apelação com réu preso e sentença modificada</strong> → Carimbo <code>7702</code>, ressalvada ordem expressa de oficiar a Vara de origem.</div>
 <div class="critical"><strong>ATENÇÃO AO PARÂMETRO DO CARIMBO:</strong> quando o parâmetro automático puxar o nome como <strong>“JOÃO e Outros”</strong>, apague o parâmetro no documento e digite manualmente os nomes específicos, por exemplo <strong>“JOÃO e MARIA”</strong>. Esse comportamento também pode ser corrigido no próprio carimbo, substituindo o parâmetro <strong>“1ª Parte Passiva”</strong> por <strong>“Partes Passivas separados por (,)”</strong>.</div>
 
 <h2 id="13-2-voto-vencido">13.2. Voto vencido e declaração de voto — abertura de conclusão</h2>
@@ -1150,6 +1150,7 @@ Antes de fazer <strong>qualquer atribuição ao revisor</strong>, confirme obrig
 <tr><td><strong>Apelação — réu <span style="color:#c62828;font-weight:900">PRESO</span> + sentença modificada</strong></td><td><strong>Réu solto:</strong> não expedir ofício nesta rotina. <strong>Vara de origem:</strong> não oficiar como regra*.<br><strong>Réu preso:</strong> somente oficiar quando o julgamento <strong>modificar a sentença</strong>. Nesse caso, comunique a <strong>VEP</strong>; se houver <strong>alteração do regime</strong>, comunique também a <strong>SEAP</strong>. Exemplo: mudança do regime fechado para o semiaberto → oficiar a SEAP <strong>por e-mail</strong>. Se a sentença for <strong>integralmente mantida</strong>, não há ofício de rotina; observe a ressalva abaixo para determinações expressas.<br><span class="small"><strong>PENDENTE:</strong> acrescentar posteriormente a anotação específica referente a violência doméstica.</span></td></tr>
 <tr><td><strong>Recurso em Sentido Estrito (RESE)</strong></td><td>A comunicação à <strong>Vara de origem</strong> somente será necessária quando o julgamento determinar <strong>soltura, decretação de prisão ou cessação de constrangimento ilegal</strong>, ou quando houver <strong>determinação expressa no Acórdão</strong>. Nesses casos, utilize preferencialmente o Carimbo <code>7662</code> — <strong>ENCAMINHO ACÓRDÃO</strong>, quando a comunicação decorrer do Acórdão; para outras decisões, utilize o Carimbo <code>7626</code> — <strong>Comunica decisão</strong>. Confira eventual <strong>urgência</strong> da providência. <strong>Nos demais casos, não é necessário comunicar a Vara de origem</strong>, ainda que o julgamento modifique a decisão recorrida, salvo determinação expressa no Acórdão.</td></tr>
 <tr><td><strong>Revisão Criminal</strong></td><td>Se o julgamento <strong>alterar a situação anterior</strong>, comunicar a <strong>Vara de origem</strong> e a <strong>VEP</strong>.</td></tr>
+<tr><td><strong>Reclamação Criminal</strong></td><td><strong>SEMPRE OFICIAR A VARA DE ORIGEM</strong>, conforme rotina da Secretaria, mesmo sem determinação expressa de comunicação. Se a comunicação for de acórdão, usar o modelo pertinente do item <a href="#13-1-comunicar-decisao-juizo-origem"><strong>13.1</strong></a>; se for de outra decisão, conferir o carimbo adequado.</td></tr>
 </tbody>
 </table>
 <div class="critical"><strong>CARIMBO <code>7702</code> — [VEP - AG. EXEC./AP. PROVIDA RÉU PRESO] ENC. ACÓRDÃO:</strong> utilize-o para <strong>encaminhar acórdão à VEP</strong> nos casos de <strong>Agravo em Execução Penal</strong> (comunicação sempre necessária, independentemente do resultado) e <strong>Apelação com réu preso quando a sentença for modificada e houver comunicação à VEP</strong>. O carimbo <strong>já vem timbrado e endereçado à VEP</strong>; não é necessário editar o endereçamento. <strong>Não utilize o <code>7702</code> quando o acórdão determinar expressamente “OFICIAR A VARA DE ORIGEM”:</strong> nesse caso, utilize o <strong>carimbo padrão <code>7662</code> — ENCAMINHO ACÓRDÃO</strong>, com endereçamento à Vara de origem. Em Apelações, o modelo padrão normalmente vem endereçado à Vara de origem, e não à VEP. Confira sempre o destinatário indicado no acórdão antes de expedir o ofício.</div>
@@ -1743,8 +1744,9 @@ At.te,</code></pre>
 <div class="icon-note"><strong>Resumo:</strong> juntar petição como <strong>Recurso Ordinário</strong> → Remessa <code>123</code> → Destinatário <code>50666</code> → Motivo <strong>Autuar</strong> → confirmar <strong>Sim</strong> → Salvar → abrir movimento → Carimbo <code>7591</code>.</div>
 <h2 id="22-3-embargos-infringentes">22.3. Embargos Infringentes — remessa à 2ª Vice-Presidência</h2>
 <p>Após a interposição dos <strong>Embargos Infringentes</strong>, realize a certificação e abra conclusão ao <strong>RELATOR ORIGINAL do processo, ainda que tenha sido vencido</strong>, conforme o <a href="#19-1-certidao-de-tempestividade"><strong>item 19.1</strong></a>. <strong>Não encaminhe a conclusão ao redator do acórdão ou Relator Designado</strong> somente porque o relator original ficou vencido. <strong>Quando retornar despacho recebendo os embargos</strong>, providencie a remessa à <strong>2ª Vice-Presidência</strong>.</p>
+<div class="critical"><strong>DESPACHO QUE RECEBE OS EMBARGOS INFRINGENTES — ROTINA DA SECRETARIA:</strong> quando houver <strong>somente a Defensoria Pública (DP)</strong> na hipótese indicada, <strong>NÃO É NECESSÁRIO PUBLICAR o despacho de recebimento</strong>. Também <strong>NÃO É NECESSÁRIO INTIMAR O MINISTÉRIO PÚBLICO</strong> desse despacho. <strong>Após o despacho que recebe os Embargos Infringentes, basta providenciar a remessa à 2ª Vice-Presidência</strong>, sem aguardar publicação ou intimação do MP nessa rotina. Confira se não há determinação expressa diversa no despacho.</div>
 <ol>
-<li>Confira se há <strong>despacho determinando o prosseguimento dos Embargos Infringentes</strong>, frequentemente com a redação <em>“Dê-se prosseguimento na forma do Regimento Interno do Tribunal de Justiça.”</em> A remessa descrita aqui ocorre <strong>após esse despacho</strong>, não imediatamente após a interposição. Verifique o contexto do despacho antes de movimentar.</li>
+<li>Confira se há <strong>despacho determinando o prosseguimento dos Embargos Infringentes</strong>, frequentemente com a redação <em>“Dê-se prosseguimento na forma do Regimento Interno do Tribunal de Justiça.”</em> A remessa descrita aqui ocorre <strong>após esse despacho</strong>, não imediatamente após a interposição. Verifique o contexto do despacho antes de movimentar. <strong>Na hipótese de atuação apenas da DP, dispensa-se a publicação do despacho de recebimento; não é necessário intimar o MP; prossiga diretamente à remessa à 2ª VP.</strong></li>
 <li>Crie uma nova movimentação com <strong>Fase <code>123</code> — Remessa</strong>.</li>
 <li>Em <strong>Destinatário</strong>, informe <code>50663</code>.</li>
 <li>Em <strong>Complemento 2</strong>, informe <code>50080</code>.</li>
@@ -1753,7 +1755,7 @@ At.te,</code></pre>
 <li>Conferidos os dados, <strong>salve a movimentação</strong>.</li>
 <li><strong>Abra o movimento de remessa salvo</strong> e aplique o <strong>Carimbo <code>7591</code> — REMESSA NOVA</strong>.</li>
 </ol>
-<div class="icon-note"><strong>Resumo:</strong> interposição dos Embargos Infringentes → certidão → conclusão ao relator original (mesmo vencido) → <strong>despacho recebendo os embargos</strong> → Fase <code>123</code> → Destinatário <code>50663</code> → Complemento 2 <code>50080</code> → <strong>Motivo: Embargos Infringentes</strong> → <strong>confirmar Destino <code>3205</code></strong> → salvar → abrir o movimento → <strong>Carimbo <code>7591</code> — REMESSA NOVA</strong>.</div>
+<div class="icon-note"><strong>Resumo:</strong> interposição dos Embargos Infringentes → certidão → conclusão ao relator original (mesmo vencido) → <strong>despacho recebendo os embargos</strong> → <strong>somente DP: sem publicação do despacho e sem intimação do MP; remessa direta à 2ª VP</strong> → Fase <code>123</code> → Destinatário <code>50663</code> → Complemento 2 <code>50080</code> → <strong>Motivo: Embargos Infringentes</strong> → <strong>confirmar Destino <code>3205</code></strong> → salvar → abrir o movimento → <strong>Carimbo <code>7591</code> — REMESSA NOVA</strong>.</div>
 <h2 id="22-4-recebimento-decisao-stj">22.4. Recebimento de decisão do STJ</h2>
 <p>Quando chegar uma <strong>decisão do Superior Tribunal de Justiça (STJ)</strong> relacionada a processo em tramitação na Câmara, a Secretaria e o gabinete devem verificar seu conteúdo e as possíveis providências necessárias.</p>
 <ol>
@@ -2787,7 +2789,9 @@ Complemento 1: 9999
 <details class="collapse-block" id="historico-versoes">
 <summary>Histórico de versões</summary>
 <div class="collapse-content">
-<p>Versão consolidada: <strong>2.58 — 04-12-26</strong>.</p>
+<p>Versão consolidada: <strong>2.60 — 07-12-26</strong>.</p>
+<p><strong>Alteração da versão 2.60:</strong> item <strong>22.3 — Embargos Infringentes</strong>: esclarecido que, na hipótese indicada de atuação apenas da <strong>Defensoria Pública</strong>, <strong>não é necessário publicar o despacho de recebimento nem intimar o Ministério Público</strong>; recebido o recurso por despacho, segue-se diretamente para a <strong>remessa à 2ª Vice-Presidência</strong>, ressalvada determinação expressa diversa. Atualizados alerta, primeiro passo e resumo.</p>
+<p><strong>Alteração da versão 2.59:</strong> nos itens <strong>13.1 e 13.3</strong>, incluída a orientação expressa da Secretaria de <strong>SEMPRE OFICIAR A VARA DE ORIGEM EM RECLAMAÇÃO CRIMINAL</strong>, com destaque na regra de comunicação, no resumo e na tabela de providências pós-sessão.</p>
 <p><strong>Alteração da versão 2.58:</strong> ampliada a seção <strong>27 — Sessão de Julgamento</strong> com acesso ao Gerenciador apenas após o horário inicial da sessão; uso antecipado de <strong>Sessões → Pauta Interna</strong>; seleção do órgão julgador/data; distinção entre abas Pauta e Sessão; conferência dos votos, resultado e redator do acórdão com pesquisa <strong>F2</strong> nos campos Resultado, Decisão 1 e Voto 1; edição obrigatória da Certidão de Julgamento com cada assunto em parágrafo separado; identificação das cores bordô, azul, amarelo e negrito, e dos tipos de inclusão na Pauta Interna. Incluídas as imagens <code>sessao1.png</code> a <code>sessao5.png</code>.</p>
 <p><strong>Alteração da versão 2.57:</strong> item <strong>22.1</strong>: adicionado o passo final de abrir o movimento de remessa de REsp/RE após salvar e aplicar o Carimbo <code>7591</code> — REMESSA NOVA. Item <strong>11.1</strong>: eliminada a atribuição duplicada, pois o sorteio informatizado já designa o revisor; após conferir o movimento, abrir diretamente a conclusão ao revisor sorteado. Item <strong>26.5</strong>: exigida comprovação da instalação efetiva da tornozeleira antes da certidão de cumprimento, com inclusão da imagem <code>monitoramenteoemail.png</code>. Criada a seção <strong>27 — Sessão de Julgamento</strong>, inicialmente reservada para conteúdo futuro.</p>
 <p><strong>Alteração da versão 2.56:</strong> acrescentado ao item <strong>24 — Alvará de Soltura</strong> o tópico <strong>24.0 — Certidão / Nada Consta</strong>, com vídeo de confecção, esclarecimento de que qualquer integrante da equipe pode preparar a certidão, mas <strong>somente a Secretária ou Subsecretária podem assinar com token</strong>, e indicação de texto detalhado pendente. Reforçada nos itens <strong>24.4 e 26 (26.1, 26.2 e 26.4)</strong> a <strong>proibição de enviar Mandado de Monitoramento Eletrônico sem o Termo de Compromisso obrigatório</strong>, mantendo Fase <code>60</code>, Complemento <code>528</code> e Carimbo <code>7710</code>.</p>
