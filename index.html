@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manual EJUD - V2.71</title>
+<title>Manual EJUD - V2.72</title>
 <style>
 :root {
   --bg:#f5f7fb; --panel:#ffffff; --text:#1d2433; --muted:#64748b;
@@ -123,7 +123,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 <body>
 <header>
   <div class="toolbar">
-    <div class="brand">Manual EJUD · v2.71</div>
+    <div class="brand">Manual EJUD · v2.72</div>
     <input id="search" type="search" placeholder="Pesquisar no manual…">
     <button id="clearSearch">Limpar</button>
     <button id="theme">Tema</button>
@@ -149,7 +149,7 @@ details.collapse-block>.collapse-content{padding:0 16px 14px}
 
   <main id="content">
     <h1 id="manual-pratico-de-utilizacao-do-ejud">Manual prático de utilização do eJUD</h1>
-<div class="version-tag" id="manual-version">Versão 2.71 · 16-12-26</div>
+<div class="version-tag" id="manual-version">Versão 2.72 · 16-12-26</div>
 <h2 id="rotinas-de-processamento-criminal-2o-grau">Rotinas de processamento criminal – 2º grau</h2>
 <div class="critical"><strong>ATENÇÃO — JANELA DE HORÁRIO PARA CONCLUSÃO:</strong> na <strong>9ª Câmara Criminal</strong> e no <strong>5º Grupo de Câmaras Criminais</strong>, a conclusão <strong>só pode ser aberta entre as 11h e as 17h</strong>. <strong>Não abra antes das 11h nem após as 17h.</strong></div>
 <blockquote>
@@ -772,6 +772,26 @@ Sim   Não
 → Carimbo/assinatura
 </code></pre>
 <div class="critical"><strong>HORÁRIO:</strong> para a <strong>9ª Câmara Criminal</strong> e o <strong>5º Grupo de Câmaras Criminais</strong>, a conclusão só pode ser aberta <strong>entre as 11h e as 17h</strong>. <strong>Antes das 11h também não pode.</strong></div>
+<h2 id="8-6-correcao-de-protocolo">8.6. Correção de protocolo — petição vinculada ou classificada incorretamente</h2>
+<p>Utilize esta rotina quando uma petição for atribuída ao processo errado, não estiver vinculada a nenhum processo ou tiver sido protocolada com o tipo de documento incorreto.</p>
+<ol>
+<li>Localize e copie o <strong>número de protocolo da petição</strong> (exemplo: <code>3204/2026.00993794</code>).</li>
+<li>No eJUD, acesse <strong>Movimentação → Petição → Correção de Protocolo</strong>.</li>
+<li>Cole o número do protocolo e pesquise a petição.</li>
+<li>Confira o conteúdo da peça e os dados do protocolo para identificar a correção necessária:</li>
+</ol>
+<table>
+<thead><tr><th>Situação</th><th>Correção</th></tr></thead>
+<tbody>
+<tr><td><strong>Petição atribuída ao processo errado</strong></td><td>Corrigir a vinculação para o processo efetivamente indicado na peça, conferindo os números dos processos envolvidos.</td></tr>
+<tr><td><strong>Petição sem processo vinculado</strong></td><td>Preencher o <strong>número do processo de 2ª instância</strong> e o <strong>número do processo de 1ª instância (originário)</strong>.</td></tr>
+<tr><td><strong>Tipo de documento incorreto</strong></td><td>No campo de tipo de documento, pressionar <strong>F2</strong> e selecionar a classificação correspondente ao conteúdo da peça. Exemplo: alterar Recurso Especial (<code>50018</code>) para Petição comum (<code>625</code>), quando for efetivamente uma petição comum. Conferir os códigos por F2.</td></tr>
+</tbody>
+</table>
+<img class="manual-img grande" src="/manualejud/Imagens/protocolopet.png" alt="Tela de Correção de Protocolo de Petição no eJUD">
+<p>Confirme a correção e verifique se a petição ficou vinculada ao processo correto e com o tipo de documento adequado.</p>
+<div class="critical"><strong>ATENÇÃO — BLOQUEIO INDEVIDO DE BAIXA OU ARQUIVAMENTO:</strong> uma petição comum registrada erroneamente como <strong>Recurso Especial</strong> pode fazer o eJUD impedir a baixa ou o arquivamento por identificar um recurso pendente inexistente. Confira o conteúdo da peça e corrija a classificação pela <strong>Correção de Protocolo</strong> antes de prosseguir com a rotina do <a href="#25-arquivamento"><strong>item 25</strong></a>. Não altere a classificação de um recurso efetivamente interposto para contornar o bloqueio.</div>
+<div class="icon-note"><strong>Resumo:</strong> copiar protocolo → Movimentação → Petição → Correção de Protocolo → pesquisar → corrigir vinculação ou tipo de documento (F2) → conferir a correção.</div>
 <hr />
 <h1 id="9-conclusao-ao-relator">9. Conclusão ao relator</h1>
 <div class="critical"><strong>REGRA OPERACIONAL IMPORTANTE:</strong> se o processo for da <strong>9ª Câmara Criminal</strong> ou do <strong>5º Grupo de Câmaras Criminais</strong>, a conclusão <strong>só pode ser aberta entre as 11h e as 17h</strong>. Não abrir a conclusão <strong>antes das 11h nem após as 17h</strong>.</div>
@@ -2129,6 +2149,7 @@ At.te,</code></pre>
 <hr />
 <h1 id="25-arquivamento">25. Arquivamento e Baixa — finalização sem interposição de recurso</h1>
 <div class="critical"><strong>ANTES DE FINALIZAR:</strong> confira os prazos recursais e certifique-se de que <strong>todos os prazos aplicáveis decorreram sem interposição de recurso</strong>. Não arquive nem baixe o processo enquanto houver prazo pendente.</div>
+<div class="icon-note"><strong>Bloqueio por Recurso Especial pendente:</strong> se o eJUD impedir a baixa ou o arquivamento e a peça registrada como recurso for, na realidade, uma petição comum, confira seu conteúdo e regularize o tipo de documento conforme o <a href="#8-6-correcao-de-protocolo"><strong>item 8.6 — Correção de protocolo</strong></a>. Não prossiga se houver recurso efetivamente pendente.</div>
 <div class="icon-note"><strong>DESTINO CONFORME A CLASSE E O FINAL DO PROCESSO:</strong><ul><li><strong>APELAÇÃO:</strong> <strong>BAIXA ao juízo de origem</strong> (item <a href="#25-3-baixa-primeira-instancia"><strong>25.3</strong></a>). <strong>NÃO ARQUIVAR na Secretaria.</strong></li><li><strong>EMBARGOS INFRINGENTES:</strong> <strong>BAIXA juntamente com a APELAÇÃO</strong> à origem, após o encerramento da tramitação e o decurso dos prazos cabíveis (item <a href="#25-3-baixa-primeira-instancia"><strong>25.3</strong></a>). <strong>NÃO ARQUIVAR na Secretaria.</strong></li><li><strong>Recurso em Sentido Estrito (RESE):</strong> realizar a <strong>baixa ao juízo de origem</strong> (item <a href="#25-3-baixa-primeira-instancia"><strong>25.3</strong></a>).</li><li><strong>Final 0000 — processos originários, incluindo Agravo de Instrumento:</strong> arquivar definitivamente <strong>na Secretaria</strong> (item <a href="#25-2-arquivamento-definitivo"><strong>25.2</strong></a>).</li><li><strong>Final 0500 — Agravo em Execução Penal:</strong> também arquivar definitivamente <strong>na Secretaria</strong> (item <a href="#25-2-arquivamento-definitivo"><strong>25.2</strong></a>), embora seja um recurso.</li></ul><strong>Não confunda Embargos Infringentes da Apelação com processos que devem ser arquivados pelo final: os Embargos Infringentes acompanham a baixa da Apelação.</strong></div>
 <h2 id="25-1-certidao-sem-recurso">25.1. Certidão de Não Interposição de Recurso</h2>
 <p>Antes do arquivamento ou da baixa, registre a certidão de que não houve interposição de recurso:</p>
@@ -2641,6 +2662,7 @@ At.te,</code></pre>
 → confirmar
 → visualizar a peça
 </code></pre>
+<div class="icon-note"><strong>Petição vinculada ao processo errado, sem vinculação ou com tipo incorreto?</strong> Consulte o <a href="#8-6-correcao-de-protocolo"><strong>item 8.6 — Correção de protocolo</strong></a>.</div>
 <h2 id="c-6-comprovante-de-malote">C.6. Comprovante de Malote</h2>
 <pre><code class="language-text">Novo
 → Fase 60
@@ -2839,7 +2861,8 @@ Complemento 1: 9999
 <details class="collapse-block" id="historico-versoes">
 <summary>Histórico de versões</summary>
 <div class="collapse-content">
-<p>Versão consolidada: <strong>2.71 — 16-12-26</strong>.</p>
+<p>Versão consolidada: <strong>2.72 — 16-12-26</strong>.</p>
+<p><strong>Alteração da versão 2.72:</strong> criado o item <strong>8.6 — Correção de protocolo</strong>, com o caminho Movimentação → Petição → Correção de Protocolo, pesquisa pelo número de protocolo, correção de vinculação aos processos de 1ª e 2ª instâncias e alteração do tipo de documento por F2. Incluída a imagem <code>protocolopet.png</code> e alertas sobre bloqueio indevido de baixa ou arquivamento por petição comum classificada como Recurso Especial, com referências cruzadas nos itens 25 e C.5.</p>
 <p><strong>Alteração da versão 2.71:</strong> corrigida a calculadora de prazos (E.1): suspensões ordinárias intercorrentes não interrompem a contagem penal em dias corridos; continuam bloqueando início e vencimento. Preservadas a suspensão legal do art. 798-A do CPP, suas exceções e a contagem em dias úteis. Ajustada a marcação do calendário e incluída referência ao STJ (AgRg no AREsp 3.253.685/RJ).</p>
 <p><strong>Alteração da versão 2.70:</strong> no item <strong>6.1</strong>, mantido aberto por padrão o bloco de parecer do MP do 5º Grupo, com destaque permanente para o destinatário <code>8438</code> — AAOCRIM/MPRJ, o Complemento 3 <code>66583</code> e a exceção da Revisão Criminal.</p>
 <p><strong>Alteração da versão 2.69:</strong> incluída orientação de <strong>cobrança de parecer do Ministério Público</strong> quando o processo ultrapassar <strong>30 dias</strong> na pasta <strong>“Aguardando Parecer do MP”</strong> e ficar vermelho: enviar e-mail para <strong>caai.gerlogistica@mprj.mp.br</strong>. Adicionada referência também no fluxo rápido <strong>C.1</strong>.</p>
